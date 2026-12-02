@@ -1,0 +1,6 @@
+{
+  "tickers": [],
+  "sortBy": "change30Pct_desc",
+  "minOpenRoles": 200,
+  "maxResults": 50
+}

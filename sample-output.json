@@ -1,0 +1,197 @@
+[
+  {
+    "ticker": "HD",
+    "tickers": [
+      "HD"
+    ],
+    "exchange": "NYSE",
+    "company": "Home Depot",
+    "employers": [
+      {
+        "name": "Home Depot",
+        "platform": "brassring",
+        "boardUrl": "https://sjobs.brassring.com/TGnewUI/Search/Home/Home?partnerid=25526&siteid=5032",
+        "openRoles": 24008
+      }
+    ],
+    "openRoles": 24008,
+    "openRoles7DaysAgo": 24007,
+    "openRoles30DaysAgo": 24004,
+    "change7": 1,
+    "change30": 4,
+    "change7Pct": 0,
+    "change30Pct": 0,
+    "opened30": 14,
+    "closed30": 10,
+    "leadershipRoles": 1,
+    "seniorRoles": 0,
+    "juniorRoles": 2297,
+    "remoteRoles": 0,
+    "newLocations30": [
+      "0257 - ST PETE (R)",
+      "0404 - APACHE JUNCTION",
+      "0408 - CASA GRANDE",
+      "0420 - SCOTTSDALE (RELO)",
+      "0804 - N HUNTSVILLE",
+      "3021 - KANSAS CITY/MIDTOWN",
+      "3908 - W. OKLAHOMA CITY",
+      "6159 - CORNING/ERWIN"
+    ],
+    "newestPost": "2026-11-26",
+    "historyFrom": "2026-09-23",
+    "asOf": "2026-12-01",
+    "matchedBy": "name+website",
+    "recordType": "company"
+  },
+  {
+    "ticker": "NVDA",
+    "tickers": [
+      "NVDA"
+    ],
+    "exchange": "NASDAQ",
+    "company": "NVIDIA",
+    "employers": [
+      {
+        "name": "NVIDIA (nvidia)",
+        "platform": "workday",
+        "boardUrl": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite",
+        "openRoles": 2624
+      }
+    ],
+    "openRoles": 2624,
+    "openRoles7DaysAgo": 2665,
+    "openRoles30DaysAgo": 2815,
+    "openRoles90DaysAgo": 2594,
+    "change7": -41,
+    "change30": -191,
+    "change90": 30,
+    "change7Pct": -1.5,
+    "change30Pct": -6.8,
+    "change90Pct": 1.2,
+    "opened30": 656,
+    "closed30": 847,
+    "leadershipRoles": 208,
+    "seniorRoles": 1444,
+    "juniorRoles": 234,
+    "remoteRoles": 212,
+    "newLocations30": [
+      "Armenia, Yerevan",
+      "Austin, Texas, United States",
+      "Australia, Remote",
+      "Bengaluru, India",
+      "Berlin, Germany",
+      "California, United States",
+      "Canada",
+      "Canada, Remote"
+    ],
+    "newestPost": "2026-12-01",
+    "historyFrom": "2026-08-28",
+    "asOf": "2026-12-01",
+    "matchedBy": "website",
+    "openOver90Days": 1188,
+    "openOver90DaysPct": 45.3,
+    "recordType": "company"
+  },
+  {
+    "ticker": "WMT",
+    "tickers": [
+      "WMT"
+    ],
+    "exchange": "NASDAQ",
+    "company": "Walmart",
+    "employers": [
+      {
+        "name": "Walmart (walmart)",
+        "platform": "workday",
+        "boardUrl": "https://walmart.wd504.myworkdayjobs.com/walmartexternal",
+        "openRoles": 19409
+      }
+    ],
+    "openRoles": 19409,
+    "openRoles7DaysAgo": 20114,
+    "openRoles30DaysAgo": 20865,
+    "openRoles90DaysAgo": 15732,
+    "change7": -705,
+    "change30": -1456,
+    "change90": 3677,
+    "change7Pct": -3.5,
+    "change30Pct": -7,
+    "change90Pct": 23.4,
+    "opened30": 11425,
+    "closed30": 12881,
+    "leadershipRoles": 2164,
+    "seniorRoles": 670,
+    "juniorRoles": 7985,
+    "remoteRoles": 0,
+    "newLocations30": [
+      "(CAN) AB AIRDRIE 01050 WM SUPERCENTER",
+      "(CAN) AB CALGARY 01097 WM SUPERCENTER",
+      "(CAN) AB CALGARY 01136 WM SUPERCENTER",
+      "(CAN) AB CALGARY 03011 WM SUPERCENTER",
+      "(CAN) AB CALGARY 03013 WM SUPERCENTER",
+      "(CAN) AB CALGARY 03151 WM SUPERCENTER",
+      "(CAN) AB CALGARY 03650 WM SUPERCENTER",
+      "(CAN) AB CALGARY 05726 WM SUPERCENTER"
+    ],
+    "newestPost": "2026-12-01",
+    "historyFrom": "2026-08-28",
+    "asOf": "2026-12-01",
+    "matchedBy": "website",
+    "openOver90Days": 7648,
+    "openOver90DaysPct": 39.4,
+    "recordType": "company"
+  },
+  {
+    "ticker": "MSFT",
+    "tickers": [
+      "MSFT"
+    ],
+    "exchange": "NASDAQ",
+    "company": "Microsoft",
+    "employers": [
+      {
+        "name": "Microsoft",
+        "platform": "eightfold",
+        "boardUrl": "https://microsoft.eightfold.ai",
+        "openRoles": 2078,
+        "openRolesStated": true
+      }
+    ],
+    "openRoles": 2078,
+    "departments": [
+      "Software Engineering",
+      "Cloud Solution Architecture",
+      "Technical Program Management",
+      "Silicon Engineering",
+      "Digital Solution Area Specialists",
+      "Product Management",
+      "Business Program Management",
+      "Data Center Technicians"
+    ],
+    "newDepartments30": [
+      "Account Management",
+      "Account Technology",
+      "Accounting",
+      "Advertising",
+      "Advertising Account Management",
+      "Applied Sciences",
+      "Brand",
+      "Business Development"
+    ],
+    "newLocations30": [
+      "Argentina, Buenos Aires, Buenos Aires",
+      "Australia, Australian Capital Territory, Canberra",
+      "Australia, Multiple Locations, Multiple Locations",
+      "Australia, New South Wales, Sydney",
+      "Australia, Queensland, Brisbane",
+      "Australia, Victoria, Melbourne",
+      "Australia, Western Australia, Perth",
+      "Austria, Multiple Locations, Multiple Locations"
+    ],
+    "newestPost": "2026-12-01",
+    "historyFrom": "2026-11-29",
+    "asOf": "2026-12-01",
+    "matchedBy": "name+website",
+    "recordType": "company"
+  }
+]
